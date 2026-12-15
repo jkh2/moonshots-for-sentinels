@@ -18,6 +18,16 @@ A running checklist of the "Key claims to verify" from each episode outline, gro
 - [ ] **12.** Dave expects a new frontier-model wave "before Christmas"; current frontier products are said to be deliberately limited in AI research, biotech and chemistry. Opinion/speculation, not confirmed. ([00:12:00](episodes/ep321-2026-12-11.md#000945-chinas-cheap-ai-models-threaten-us-dominance))
 - [ ] **13.** Dario said merging all AI companies is "one of 20 ideas". Check against the TIME interview. ([00:05:35](episodes/ep321-2026-12-11.md#000535-should-the-government-nationalize-ai))
 
+## EP #316 · 2026-11-26 · [outline](episodes/ep316-2026-11-26.md)
+
+- [ ] **1.** Alexander predicts bulk in silico cures for the top ~5,000 diseases within 1 to 2 years and LEV. Prediction, not a report. [no source given] ([00:08:29](episodes/ep316-2026-11-26.md#000829-curing-disease-and-longevity-escape-velocity))
+- [ ] **2.** About 150,000 people die every day. [no source given] ([00:08:29](episodes/ep316-2026-11-26.md#000829-curing-disease-and-longevity-escape-velocity))
+- [ ] **3.** ~14% of the US is foreign-born or naturalized, yet ~60% of tech CEOs by market cap are; dropouts 3x and adoptees 10x more likely to succeed. [no source given] ([00:31:06](episodes/ep316-2026-11-26.md#003106-why-adversity-creates-successful-leaders))
+- [ ] **4.** A Google survey of 150,000 people found a single trait that predicted employee success (trait garbled in captions). [per a Google survey, as Salim described it] ([00:31:06](episodes/ep316-2026-11-26.md#003106-why-adversity-creates-successful-leaders))
+- [ ] **5.** Fountain Life: 3.3% of members who thought they were healthy had undetected cancer. Sponsor claim. [Fountain Life member data] ([00:31:06](episodes/ep316-2026-11-26.md#003106-why-adversity-creates-successful-leaders))
+- [ ] **6.** XPRIZE: announced 1996 with a $10M prize; Ansari donor sold her company for $1.3B (Telecom Technologies to Sonus Networks per captions). [Fortune magazine, as Peter described] ([00:43:30](episodes/ep316-2026-11-26.md#004330-150-rejections-and-the-birth-of-xprize))
+- [ ] **7.** About 7% of all humans who have ever lived are alive now. [no source given; "it has been estimated"] ([00:48:34](episodes/ep316-2026-11-26.md#004834-gratitude-for-being-alive-to-experience-the-singularity))
+
 ## EP #315 · 2026-11-24 · [outline](episodes/ep315-2026-11-24.md)
 
 - [ ] **1.** NVIDIA's value jumped ~$1.09T (+36%) to ~$4T on Jensen Huang's reinstatement after 11 days out. [no source given] ([00:00:00](episodes/ep315-2026-11-24.md#000000-jensen-huang-returns-to-nvidia))
