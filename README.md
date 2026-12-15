@@ -20,6 +20,8 @@ episodes/
 topics/
   README.md            index of topic files
   <topic>.md           running index of dated entries for one topic, newest first
+analysis/
+  <name>.md            cross-episode syntheses (written from the outlines, not transcripts)
 ```
 
 ## Episodes
@@ -51,6 +53,14 @@ topics/
 | Open and free models | [topics/open-and-free-models.md](topics/open-and-free-models.md) |
 | Privacy and surveillance | [topics/privacy-and-surveillance.md](topics/privacy-and-surveillance.md) |
 | Space and orbital infrastructure | [topics/space-and-orbital-infrastructure.md](topics/space-and-orbital-infrastructure.md) |
+
+## Analysis
+
+Cross-episode syntheses built from the outlines. Speakers are inferred and sources are as the hosts gave them, unverified.
+
+| Analysis | Episodes |
+|---|---|
+| [Identity, memory, personhood and control](analysis/identity-memory-personhood-and-control-eps314-321.md) | EP #314–#321 |
 
 ## Outline format
 
