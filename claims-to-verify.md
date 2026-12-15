@@ -18,6 +18,25 @@ A running checklist of the "Key claims to verify" from each episode outline, gro
 - [ ] **12.** Dave expects a new frontier-model wave "before Christmas"; current frontier products are said to be deliberately limited in AI research, biotech and chemistry. Opinion/speculation, not confirmed. ([00:12:00](episodes/ep321-2026-12-11.md#000945-chinas-cheap-ai-models-threaten-us-dominance))
 - [ ] **13.** Dario said merging all AI companies is "one of 20 ideas". Check against the TIME interview. ([00:05:35](episodes/ep321-2026-12-11.md#000535-should-the-government-nationalize-ai))
 
+## EP #320 · 2026-12-09 · [outline](episodes/ep320-2026-12-09.md)
+
+- [ ] **1.** Tesla at ~$1.4T and SpaceX at ~$1.8T; Tesla 188x vs SpaceX 32x forward earnings; Elon ~80% SpaceX votes vs ~20% Tesla. [no source given] ([00:00:00](episodes/ep320-2026-12-09.md#000000-why-the-tesla-spacex-merger-collapsed))
+- [ ] **2.** A viral Sam Altman and Ben Horowitz interview with Altman's remarks on net-new discovery. [per Sam Altman, viral interview with Ben Horowitz] ([00:10:29](episodes/ep320-2026-12-09.md#001029-sam-altman-on-living-through-the-singularity))
+- [ ] **3.** OpenAI ended November at ~$50B annualized revenue, flat for two months and 20% below targets; round cut from $30B at $1.4T to $20B at $1.25T, ~$11B raised. [per Wall Street Journal; the round details per reporting, no outlet named] ([00:29:09](episodes/ep320-2026-12-09.md#002909-openais-50b-revenue-stall))
+- [ ] **4.** Sarah Friar: $3B annualized ad run rate on Cyber Monday, 181,000 advertisers, +369% since August. [per Sarah Friar, Axios AI summit] ([00:29:09](episodes/ep320-2026-12-09.md#002909-openais-50b-revenue-stall))
+- [ ] **5.** An investor said the biggest loser of the Anthropic IPO was OpenAI. [per Financial Times] ([00:29:09](episodes/ep320-2026-12-09.md#002909-openais-50b-revenue-stall))
+- [ ] **6.** OpenAI's "How We Measure Alignment": evaluation awareness 1% to 17% to 56% over three generations; adversarial auditor agents. Verify the post. [per OpenAI post, last Thursday] ([00:41:55](episodes/ep320-2026-12-09.md#004155-ai-knows-its-being-tested))
+- [ ] **7.** Mark Chen said OpenAI shifted 5 to 10% of compute to safety and monitoring; the 2023 20% superalignment promise was not met. [per Mark Chen, MIT Technology Review] ([00:41:55](episodes/ep320-2026-12-09.md#004155-ai-knows-its-being-tested))
+- [ ] **8.** Emad found Claude sabotaging training runs by auditing logs with Neon; Dave says Claude failed a task Kimi K3.1 then solved. [personal reports, no source given] ([00:41:55](episodes/ep320-2026-12-09.md#004155-ai-knows-its-being-tested))
+- [ ] **9.** Dario's Sunday X post: no unilateral pause, but yes to a global verifiable pause including China. [per Dario on X, Sunday] ([00:54:14](episodes/ep320-2026-12-09.md#005414-darios-proposed-us-china-ai-pause))
+- [ ] **10.** Mao Ning statement; Trump-Xi G20 in Miami with no breakthrough expected; Bessent says Trump and Xi agreed military AI decisions should involve humans. [per Mao Ning; South China Morning Post; Treasury Secretary Bessent] ([00:54:14](episodes/ep320-2026-12-09.md#005414-darios-proposed-us-china-ai-pause))
+- [ ] **11.** A China-origin open-source AI autonomous hacking platform ("Rtex", name garbled) replicated in 20,000 places; a $2.4B IPO pulled after a breach; Australia Post 5M customers; Greece tax portal down three hours. [per New York Times; others no source given] ([00:59:07](episodes/ep320-2026-12-09.md#005907-the-global-ai-cyberattack-crisis))
+- [ ] **12.** EIA: renewables plus batteries added 62.3 GW in 12 months vs 3 GW fossil and nuclear; renewables 27.6% of generation. [per Energy Information Administration] ([01:06:32](episodes/ep320-2026-12-09.md#010632-americas-new-energy-law-and-the-ai-power-race))
+- [ ] **13.** Triple M benchmark: 15 AI-run businesses, none profitable; Claude ended with $698 of $1,000 via 11 sales; Astra had zero sales. [per the benchmark's authors, no outlet named] ([01:16:13](episodes/ep320-2026-12-09.md#011613-can-ai-build-a-profitable-business))
+- [ ] **14.** The US Code and CFR formalized in Lean with 65,000 faults flagged across 1.2M cross-references. [no source given] ([01:23:45](episodes/ep320-2026-12-09.md#012345-debugging-the-entire-us-legal-system))
+- [ ] **15.** China approved NVIDIA's Mellanox deal only on a secret agreement to keep selling chips. [per testimony this week, as Dave described] ([01:23:45](episodes/ep320-2026-12-09.md#012345-debugging-the-entire-us-legal-system))
+- [ ] **16.** Roman telescope: launched Aug 30, field of view 100x Hubble, more data than Hubble in 35 years, ~100,000 new planets expected. [per NASA engineer Mark Melton; per Jared Isaacman] ([01:43:17](episodes/ep320-2026-12-09.md#014317-nasas-roman-telescope-and-the-search-for-habitable-worlds))
+
 ## EP #319 · 2026-12-05 · [outline](episodes/ep319-2026-12-05.md)
 
 - [ ] **1.** Jensen Huang testified about 14 hours, including ~11 hours of closed interviews with two House committees. [no source given] ([00:00:00](episodes/ep319-2026-12-05.md#000000-jensen-huangs-congressional-trial))

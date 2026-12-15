@@ -6,6 +6,10 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #320 · 2026-12-09 · 01:16:13**: A new "make me a million" benchmark finds no AI-run business profitable after 77 hours and $1,000 each [per the benchmark's authors, no outlet named]. [EP #320 01:16:13](../episodes/ep320-2026-12-09.md#011613-can-ai-build-a-profitable-business)
+- **EP #320 · 2026-12-09 · 00:33:52**: Pay-per-outcome pricing is named the unlock for the $30T-a-year revenue targets; ads could exceed $20 per user per month [purported leaks, no source given]. [EP #320 00:33:52](../episodes/ep320-2026-12-09.md#003352-the-superintelligence-business-model)
+- **EP #320 · 2026-12-09 · 00:29:09**: OpenAI's annualized revenue flat at ~$50B with a downsized $20B raise; $3B ad run rate [per Wall Street Journal; per Sarah Friar, Axios AI summit]. [EP #320 00:29:09](../episodes/ep320-2026-12-09.md#002909-openais-50b-revenue-stall)
+- **EP #320 · 2026-12-09 · 00:00:00**: The Tesla-SpaceX merger collapses over premium and control; Tesla at 188x forward earnings [no source given]. [EP #320 00:00:00](../episodes/ep320-2026-12-09.md#000000-why-the-tesla-spacex-merger-collapsed)
 - **EP #319 · 2026-12-05 · 01:48:37**: OpenAI reverses its cutoff of xAI's Grok build (formerly Cursor); Alexander calls OpenAI desperate for enterprise revenue before its IPO [per OpenAI statement and TechCrunch, as read by Peter]. [EP #319 01:48:37](../episodes/ep319-2026-12-05.md#014837-aws-private-models-and-on-premise-ai)
 - **EP #319 · 2026-12-05 · 01:33:24**: OpenAI reportedly stalled on a $20B raise with flat revenue; a host says OpenAI maximized users while Anthropic maximized revenue per flop [reported, no outlet named]. [EP #319 01:33:24](../episodes/ep319-2026-12-05.md#013324-openais-revenue-problem)
 - **EP #319 · 2026-12-05 · 01:08:00**: Bitcoin fell to about $50K with >$2B liquidations; hosts debate whether AI-driven cryptography breaks threaten it [no source given]. [EP #319 01:08:00](../episodes/ep319-2026-12-05.md#010800-bitcoin-falls-to-50k)

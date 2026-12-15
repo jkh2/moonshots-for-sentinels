@@ -27,6 +27,7 @@ topics/
 | Episode | Published | Outline | Video |
 |---|---|---|---|
 | EP #321: Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | 2026-12-11 | [episodes/ep321-2026-12-11.md](episodes/ep321-2026-12-11.md) | [YouTube](https://www.youtube.com/watch?v=uOB3NkwkiCE) |
+| EP #320: Tesla-SpaceX Deal Dies, OpenAI Stalls at $50B, & Dario: Pause AI Only If China Does | 2026-12-09 | [episodes/ep320-2026-12-09.md](episodes/ep320-2026-12-09.md) | [YouTube](https://www.youtube.com/watch?v=HhUt9ioO5QU) |
 | EP #319: The Post-Encryption Era, Bitcoin Falls to $50K, Bernie's Superintelligence Ban ft David Friedberg | 2026-12-05 | [episodes/ep319-2026-12-05.md](episodes/ep319-2026-12-05.md) | [YouTube](https://www.youtube.com/watch?v=dI43PgZ-e2g) |
 | EP #318: Cybersecurity Unsolved Threat, Dario's 90-Day Pause, and Models Too Powerful to Ship | 2026-12-02 | [episodes/ep318-2026-12-02.md](episodes/ep318-2026-12-02.md) | [YouTube](https://www.youtube.com/watch?v=UtD5n3J_ZNU) |
 | EP #317: Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair | 2026-11-28 | [episodes/ep317-2026-11-28.md](episodes/ep317-2026-11-28.md) | [YouTube](https://www.youtube.com/watch?v=svdww-tW3Ys) |
