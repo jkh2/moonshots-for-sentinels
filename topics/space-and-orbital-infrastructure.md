@@ -6,4 +6,5 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #319 · 2026-12-05 · 01:55:47**: Amazon ordered 120 more New Glenn launches from 2029 for 5,000 Leo satellites; hosts doubt Blue Origin can catch SpaceX [no source given]. [EP #319 01:55:47](../episodes/ep319-2026-12-05.md#015547-amazon-vs-spacex-in-the-new-space-race)
 - **EP #318 · 2026-12-02 · 00:47:00**: FCC authorized a million SpaceX "Starmind" data-center satellites by 2040, with Kardashev level two named as an approval requirement [per FCC authorization, as Peter described]. [EP #318 00:47:00](../episodes/ep318-2026-12-02.md#004700-spacex-and-humanitys-dyson-swarm)

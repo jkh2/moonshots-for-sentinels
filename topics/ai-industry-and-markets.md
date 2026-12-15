@@ -6,6 +6,10 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #319 · 2026-12-05 · 01:48:37**: OpenAI reverses its cutoff of xAI's Grok build (formerly Cursor); Alexander calls OpenAI desperate for enterprise revenue before its IPO [per OpenAI statement and TechCrunch, as read by Peter]. [EP #319 01:48:37](../episodes/ep319-2026-12-05.md#014837-aws-private-models-and-on-premise-ai)
+- **EP #319 · 2026-12-05 · 01:33:24**: OpenAI reportedly stalled on a $20B raise with flat revenue; a host says OpenAI maximized users while Anthropic maximized revenue per flop [reported, no outlet named]. [EP #319 01:33:24](../episodes/ep319-2026-12-05.md#013324-openais-revenue-problem)
+- **EP #319 · 2026-12-05 · 01:08:00**: Bitcoin fell to about $50K with >$2B liquidations; hosts debate whether AI-driven cryptography breaks threaten it [no source given]. [EP #319 01:08:00](../episodes/ep319-2026-12-05.md#010800-bitcoin-falls-to-50k)
+- **EP #319 · 2026-12-05 · 00:18:08**: Elon's debt-and-abundance case and Emad's $20-30T unaccounted-spending estimate; talk of automation taxes, universal basic equity and debt jubilees [per Elon Musk, as Peter described; Emad no source given]. [EP #319 00:18:08](../episodes/ep319-2026-12-05.md#001808-can-ai-solve-the-national-debt)
 - **EP #318 · 2026-12-02 · 00:56:30**: Trump accounts: SpaceX match, Dell $6.25B and others fund $25B for 70M children; hosts debate universal basic equity [no source given]. [EP #318 00:56:30](../episodes/ep318-2026-12-02.md#005630-trump-accounts-and-universal-basic-equity)
 - **EP #317 · 2026-11-28 · 00:00:00**: Peter compares Lilly's $24.4B quarter and $44B tirzepatide sales with Anthropic's $17B quarter and OpenAI's reported $11B loss [no source given]. [EP #317 00:00:00](../episodes/ep317-2026-11-28.md#000000-glp-1s-vs-gpus-the-economics-of-longevity)
 - **EP #315 · 2026-11-24 · 00:52:30**: GTA 6 sold $3.79B in a day [per Take-Two]; hosts debate whether it really used no AI and where generative games are heading. [EP #315 00:52:30](../episodes/ep315-2026-11-24.md#005230-gta-6-and-the-future-of-generative-gaming)
