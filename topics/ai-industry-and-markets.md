@@ -1,0 +1,11 @@
+# AI industry and markets
+
+AI companies, valuations, IPOs and revenue, chips and compute supply, markets and bitcoin, and AI's economic effects including jobs and universal basic equity.
+
+Running index, newest first. Each entry links to the episode outline (not a transcript) and the timestamped section. Times are caption start times.
+
+## Entries
+
+- **EP #315 · 2026-11-24 · 00:52:30**: GTA 6 sold $3.79B in a day [per Take-Two]; hosts debate whether it really used no AI and where generative games are heading. [EP #315 00:52:30](../episodes/ep315-2026-11-24.md#005230-gta-6-and-the-future-of-generative-gaming)
+- **EP #315 · 2026-11-24 · 00:20:18**: OpenAI's disclosed pre-training perplexity chart is read as a signal that it relearned how to pre-train, and as a bid for relevance [OpenAI chart]. [EP #315 00:20:18](../episodes/ep315-2026-11-24.md#002018-openai-reveals-its-internal-intelligence-metric)
+- **EP #315 · 2026-11-24 · 00:00:00**: NVIDIA's value jumped about $1.09T on Jensen Huang's reinstatement after 11 days out; Salim lists governance reasons for the exit [no source given]. [EP #315 00:00:00](../episodes/ep315-2026-11-24.md#000000-jensen-huang-returns-to-nvidia)

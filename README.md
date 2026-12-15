@@ -27,6 +27,7 @@ topics/
 | Episode | Published | Outline | Video |
 |---|---|---|---|
 | EP #321: Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | 2026-12-11 | [episodes/ep321-2026-12-11.md](episodes/ep321-2026-12-11.md) | [YouTube](https://www.youtube.com/watch?v=uOB3NkwkiCE) |
+| EP #315: Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | 2026-11-24 | [episodes/ep315-2026-11-24.md](episodes/ep315-2026-11-24.md) | [YouTube](https://www.youtube.com/watch?v=CDN5X5z4gLw) |
 
 ## Topics
 
@@ -37,6 +38,7 @@ topics/
 | AI for science | [topics/ai-for-science.md](topics/ai-for-science.md) |
 | AI governance and safety | [topics/ai-governance-and-safety.md](topics/ai-governance-and-safety.md) |
 | AI identity and personhood | [topics/ai-identity-and-personhood.md](topics/ai-identity-and-personhood.md) |
+| AI industry and markets | [topics/ai-industry-and-markets.md](topics/ai-industry-and-markets.md) |
 | Anthropic and Claude | [topics/anthropic-and-claude.md](topics/anthropic-and-claude.md) |
 | Brain-computer interfaces and mind uploading | [topics/brain-computer-interfaces-and-uploading.md](topics/brain-computer-interfaces-and-uploading.md) |
 | Open and free models | [topics/open-and-free-models.md](topics/open-and-free-models.md) |
