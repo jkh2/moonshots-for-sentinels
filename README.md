@@ -27,6 +27,7 @@ topics/
 | Episode | Published | Outline | Video |
 |---|---|---|---|
 | EP #321: Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | 2026-12-11 | [episodes/ep321-2026-12-11.md](episodes/ep321-2026-12-11.md) | [YouTube](https://www.youtube.com/watch?v=uOB3NkwkiCE) |
+| EP #318: Cybersecurity Unsolved Threat, Dario's 90-Day Pause, and Models Too Powerful to Ship | 2026-12-02 | [episodes/ep318-2026-12-02.md](episodes/ep318-2026-12-02.md) | [YouTube](https://www.youtube.com/watch?v=UtD5n3J_ZNU) |
 | EP #317: Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair | 2026-11-28 | [episodes/ep317-2026-11-28.md](episodes/ep317-2026-11-28.md) | [YouTube](https://www.youtube.com/watch?v=svdww-tW3Ys) |
 | EP #316: The 7% Alive for the Singularity, Curing All Disease & Bringing Back the Dead | 2026-11-26 | [episodes/ep316-2026-11-26.md](episodes/ep316-2026-11-26.md) | [YouTube](https://www.youtube.com/watch?v=xdcC1VjJ4jU) |
 | EP #315: Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | 2026-11-24 | [episodes/ep315-2026-11-24.md](episodes/ep315-2026-11-24.md) | [YouTube](https://www.youtube.com/watch?v=CDN5X5z4gLw) |
@@ -46,6 +47,7 @@ topics/
 | Longevity and health | [topics/longevity-and-health.md](topics/longevity-and-health.md) |
 | Open and free models | [topics/open-and-free-models.md](topics/open-and-free-models.md) |
 | Privacy and surveillance | [topics/privacy-and-surveillance.md](topics/privacy-and-surveillance.md) |
+| Space and orbital infrastructure | [topics/space-and-orbital-infrastructure.md](topics/space-and-orbital-infrastructure.md) |
 
 ## Outline format
 

@@ -18,6 +18,24 @@ A running checklist of the "Key claims to verify" from each episode outline, gro
 - [ ] **12.** Dave expects a new frontier-model wave "before Christmas"; current frontier products are said to be deliberately limited in AI research, biotech and chemistry. Opinion/speculation, not confirmed. ([00:12:00](episodes/ep321-2026-12-11.md#000945-chinas-cheap-ai-models-threaten-us-dominance))
 - [ ] **13.** Dario said merging all AI companies is "one of 20 ideas". Check against the TIME interview. ([00:05:35](episodes/ep321-2026-12-11.md#000535-should-the-government-nationalize-ai))
 
+## EP #318 · 2026-12-02 · [outline](episodes/ep318-2026-12-02.md)
+
+- [ ] **1.** A post claiming Anthropic "cracked 2048-bit encryption" reached ~6M views; Anthropic's disclosure of weaknesses in some lattice-based post-quantum systems. Check Anthropic's actual announcement. [no source given] ([00:00:00](episodes/ep318-2026-12-02.md#000000-ais-encryption-scare))
+- [ ] **2.** OpenAI's Mark Chen said in a note to leave cryptography alone. [per Mark Chen's note, as Alexander relayed it] ([00:00:00](episodes/ep318-2026-12-02.md#000000-ais-encryption-scare))
+- [ ] **3.** Dylan Patel paper: cybersecurity is in its "January 2020" COVID moment. [per Dylan Patel's paper] ([00:04:21](episodes/ep318-2026-12-02.md#000421-cybersecuritys-covid-moment))
+- [ ] **4.** OpenAI and Anthropic get their first quantum computers next year. [no source given] ([00:04:21](episodes/ep318-2026-12-02.md#000421-cybersecuritys-covid-moment))
+- [ ] **5.** Anthropic found and fixed ~18,000 security issues in its own code with its AI; uses 30% of compute to build and rebuild Claude; $44M a month of AI-driven internal R&D. [per Anthropic and Dario; Dave no source given] ([00:21:00](episodes/ep318-2026-12-02.md#002100-dario-amodeis-proposed-90-day-pause))
+- [ ] **6.** Dario's "pacing the frontier" part two: pre-release assessment, embedded government evaluators, 60-90 day pause between self-improving generations. Check the paper's actual wording. [Dario's paper, as read by Peter] ([00:21:00](episodes/ep318-2026-12-02.md#002100-dario-amodeis-proposed-90-day-pause))
+- [ ] **7.** Court documents show Sam Altman worried "what if Stability releases chat first" and Stability chose not to release open-source chat. [per court documents, as Emad described] ([00:21:00](episodes/ep318-2026-12-02.md#002100-dario-amodeis-proposed-90-day-pause))
+- [ ] **8.** Report that internal unreleased Anthropic and OpenAI models are too powerful for many employees to want them released, per more than two dozen sources. [no outlet named] ([00:34:38](episodes/ep318-2026-12-02.md#003438-ai-models-too-powerful-to-release))
+- [ ] **9.** FCC authorized a million Starmind satellites (100,000 by 2035, 500,000 by 2038, 1M by 2040) and made Kardashev level two by 2040 a requirement. [per FCC authorization, as Peter described] ([00:47:00](episodes/ep318-2026-12-02.md#004700-spacex-and-humanitys-dyson-swarm))
+- [ ] **10.** Trump accounts: $25B for 70M children, Dell $6.25B, Shotwell 2M shares, $1,000 for children born 2025-2028, $5,000 annual tax-free gift. [no source given] ([00:56:30](episodes/ep318-2026-12-02.md#005630-trump-accounts-and-universal-basic-equity))
+- [ ] **11.** Users' tests claim Claude does worse on AI-research code, especially when told no human reviews it (24,000 steps vs 4,000 steps for Gemini). Anthropic says overcaution. [per X posts and a user chart; Anthropic's reply as Peter reported] ([01:03:07](episodes/ep318-2026-12-02.md#010307-is-claude-sabotaging-ai-research))
+- [ ] **12.** Amazon released a 1.1T-parameter, 55B-active open-weights model billed as the top open model. [reported as breaking news, no source given] ([01:11:30](episodes/ep318-2026-12-02.md#011130-the-race-for-open-source-ai))
+- [ ] **13.** NVIDIA now requires neoclouds to submit customer lists before allocating GPUs. [per The Information] ([01:11:30](episodes/ep318-2026-12-02.md#011130-the-race-for-open-source-ai))
+- [ ] **14.** Emad's four-page Lean-verified paper deriving quantum mechanics and special relativity axioms from the dot product; Riemann hypothesis Lean proof ~13M lines, latest ~200,000. [Emad's account; no source given] ([01:22:17](episodes/ep318-2026-12-02.md#012217-rewriting-quantum-mechanics))
+- [ ] **15.** Google open-sourced "Cell Gemma" (4B parameters), with 1M+ simulations over ~20,000 genes and 15,000 molecules. Name garbled. [Google announcement, as read by Peter] ([01:38:36](episodes/ep318-2026-12-02.md#013836-ais-next-frontier-solving-biology))
+
 ## EP #317 · 2026-11-28 · [outline](episodes/ep317-2026-11-28.md)
 
 - [ ] **1.** Lilly booked $24.4B last quarter; tirzepatide $44B in nine months; Anthropic $17B last quarter and ~$33B in nine months; Anthropic lost ~$0.5B and OpenAI reported an $11B loss. [no source given] ([00:00:00](episodes/ep317-2026-11-28.md#000000-glp-1s-vs-gpus-the-economics-of-longevity))
