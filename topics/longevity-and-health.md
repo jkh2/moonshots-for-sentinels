@@ -6,4 +6,8 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #317 · 2026-11-28 · 01:56:25**: Sinclair says AI-driven cures of 5,000 diseases are possible but slowed by FDA trials; he rates a universal drug "better than 50% next year, 99% in five years" [Sinclair's estimate; Hassabis and Dario cited as saying disease could be cured within a decade]. [EP #317 01:56:25](../episodes/ep317-2026-11-28.md#015625-curing-disease-and-the-future-of-universal-drugs)
+- **EP #317 · 2026-11-28 · 00:59:54**: Longevity escape velocity discussed; Alexander says LEV may already exist in "spiky" subpopulations such as GLP-1 users [no source given]. [EP #317 00:59:54](../episodes/ep317-2026-11-28.md#005954-updated-longevity-escape-velocity-timelines)
+- **EP #317 · 2026-11-28 · 00:33:57**: Sinclair's SL-100 pill extends mouse lifespan ~35% or more, with AI screening 60 billion virtual molecules [Sinclair's lab data, no publication cited]. [EP #317 00:33:57](../episodes/ep317-2026-11-28.md#003357-sl-100-developing-an-age-reversal-pill)
+- **EP #317 · 2026-11-28 · 00:14:48**: ER-100, Life Biosciences' partial epigenetic reprogramming gene therapy, is in a phase one human safety trial with early promising data [Sinclair's account]. [EP #317 00:14:48](../episodes/ep317-2026-11-28.md#001448-er-100-and-the-first-human-trials)
 - **EP #316 · 2026-11-26 · 00:08:29**: Alexander predicts bulk in silico cures for the top ~5,000 diseases in one to two years and LEV; says ~150,000 people die daily [no source given]. [EP #316 00:08:29](../episodes/ep316-2026-11-26.md#000829-curing-disease-and-longevity-escape-velocity)

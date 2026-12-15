@@ -18,6 +18,20 @@ A running checklist of the "Key claims to verify" from each episode outline, gro
 - [ ] **12.** Dave expects a new frontier-model wave "before Christmas"; current frontier products are said to be deliberately limited in AI research, biotech and chemistry. Opinion/speculation, not confirmed. ([00:12:00](episodes/ep321-2026-12-11.md#000945-chinas-cheap-ai-models-threaten-us-dominance))
 - [ ] **13.** Dario said merging all AI companies is "one of 20 ideas". Check against the TIME interview. ([00:05:35](episodes/ep321-2026-12-11.md#000535-should-the-government-nationalize-ai))
 
+## EP #317 · 2026-11-28 · [outline](episodes/ep317-2026-11-28.md)
+
+- [ ] **1.** Lilly booked $24.4B last quarter; tirzepatide $44B in nine months; Anthropic $17B last quarter and ~$33B in nine months; Anthropic lost ~$0.5B and OpenAI reported an $11B loss. [no source given] ([00:00:00](episodes/ep317-2026-11-28.md#000000-glp-1s-vs-gpus-the-economics-of-longevity))
+- [ ] **2.** Record human lifespan 122½ years; reversal shown in cells (2018), mice (2018), monkeys (2024), humans (2026, ER-100 phase one safety trial). [Sinclair's account; Nature cover 2020 per Peter] ([00:07:04](episodes/ep317-2026-11-28.md#000704-is-there-a-limit-to-human-lifespan))
+- [ ] **3.** At least 1,000 more human genes found recently (23,000 vs 22,000). [no source given] ([00:09:57](episodes/ep317-2026-11-28.md#000957-the-information-theory-of-aging))
+- [ ] **4.** LSE/Harvard paper valued longer healthy life at $86 trillion, and $365 trillion for a decade of life for everyone; ~250,000 deaths a day from age-related disease. [Sinclair's co-authored paper; no source given for deaths] ([00:28:28](episodes/ep317-2026-11-28.md#002828-the-cost-and-economic-impact-of-longevity))
+- [ ] **5.** SL-100 extends mouse lifespan ~35% (up to ~40-60% in some experiments); AI screened ~60 billion virtual molecules. [Sinclair's lab data, no publication cited] ([00:33:57](episodes/ep317-2026-11-28.md#003357-sl-100-developing-an-age-reversal-pill))
+- [ ] **6.** Cancer cell lines retain a tissue-of-origin memory; more than half of lines tested were slowed or killed by SL-100/OSK. [Sinclair's lab results, unpublished] ([00:52:00](episodes/ep317-2026-11-28.md#005200-new-approaches-to-cancer-alzheimers-and-dementia))
+- [ ] **7.** Johannes Graff reversed the age of engram cells and restored memory in mice, published in Cell. [per Cell paper, as Sinclair said] ([00:52:00](episodes/ep317-2026-11-28.md#005200-new-approaches-to-cancer-alzheimers-and-dementia))
+- [ ] **8.** Sinclair's lab budget went from ~$3-4M to zero; Friends of Sinclair Lab got ~50 donors giving $50k to $1M. [no source given] ([01:10:37](episodes/ep317-2026-11-28.md#011037-reinventing-scientific-research-and-funding))
+- [ ] **9.** Fountain Life: 88% of scanned members had detectable coronary artery disease; 23% had soft plaque. Sponsor claim. [Fountain Life data] ([01:28:17](episodes/ep317-2026-11-28.md#012817-virtual-cells-and-personalized-medicine))
+- [ ] **10.** Demis Hassabis said all disease could be cured within a decade; Dario said similar. Check the original statements. [per Demis Hassabis, ~18 months ago; Dario, no source given] ([01:56:25](episodes/ep317-2026-11-28.md#015625-curing-disease-and-the-future-of-universal-drugs))
+- [ ] **11.** Lilly and Novo presented data that their drugs reverse epigenetic age in patients. [per Lilly and Novo presentations, as Sinclair described] ([01:56:25](episodes/ep317-2026-11-28.md#015625-curing-disease-and-the-future-of-universal-drugs))
+
 ## EP #316 · 2026-11-26 · [outline](episodes/ep316-2026-11-26.md)
 
 - [ ] **1.** Alexander predicts bulk in silico cures for the top ~5,000 diseases within 1 to 2 years and LEV. Prediction, not a report. [no source given] ([00:08:29](episodes/ep316-2026-11-26.md#000829-curing-disease-and-longevity-escape-velocity))
