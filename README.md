@@ -33,6 +33,7 @@ topics/
 | EP #317: Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair | 2026-11-28 | [episodes/ep317-2026-11-28.md](episodes/ep317-2026-11-28.md) | [YouTube](https://www.youtube.com/watch?v=svdww-tW3Ys) |
 | EP #316: The 7% Alive for the Singularity, Curing All Disease & Bringing Back the Dead | 2026-11-26 | [episodes/ep316-2026-11-26.md](episodes/ep316-2026-11-26.md) | [YouTube](https://www.youtube.com/watch?v=xdcC1VjJ4jU) |
 | EP #315: Trump Brings Back Jensen, OpenAI Pitches an AI Speed Limit, and AI Passes the Mirror Test | 2026-11-24 | [episodes/ep315-2026-11-24.md](episodes/ep315-2026-11-24.md) | [YouTube](https://www.youtube.com/watch?v=CDN5X5z4gLw) |
+| EP #314: AI Market Shocks, Anthropic's Stock Slide, Gemini Releases, and Elon's $435M Bet | 2026-11-21 | [episodes/ep314-2026-11-21.md](episodes/ep314-2026-11-21.md) | [YouTube](https://www.youtube.com/watch?v=_7FICfOHTV8) |
 
 ## Topics
 
