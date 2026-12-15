@@ -1,0 +1,15 @@
+# Topics
+
+Running indexes by topic, newest entries first. See the [repo README](../README.md) for how entries are added.
+
+| Topic file | Covers |
+|---|---|
+| [ai-and-national-security.md](ai-and-national-security.md) | AI as an instrument of state power, intelligence agencies and AI labs, US–China AI competition, espionage, and cyber incidents. |
+| [ai-energy-and-environment.md](ai-energy-and-environment.md) | Energy and water use of AI, data-center footprint, efficiency gains, and comparisons with other uses. |
+| [ai-for-science.md](ai-for-science.md) | AI making or accelerating scientific discoveries, autonomous research agents, robotic and wet labs, and mining historical or untapped data. Sponsored segments go here only if they carry substantive claims, marked as sponsored. |
+| [ai-governance-and-safety.md](ai-governance-and-safety.md) | AI safety culture, alignment, containment versus resilience, control of superintelligence, nationalization or regulation of AI labs, and who controls AI. |
+| [ai-identity-and-personhood.md](ai-identity-and-personhood.md) | AI personhood, consciousness and moral status, humans merging with AI, and the human–AI relationship. Relevant to the SIDLF framework. |
+| [anthropic-and-claude.md](anthropic-and-claude.md) | Anthropic as a company and lab, Dario Amodei, and anything Claude the model does. Policy debates about Anthropic also appear in ai-governance-and-safety.md; Claude doing science also appears in ai-for-science.md. |
+| [brain-computer-interfaces-and-uploading.md](brain-computer-interfaces-and-uploading.md) | Brain foundation models, neural decoding, brain-computer interfaces, and behavioral, functional or structural mind uploading. |
+| [open-and-free-models.md](open-and-free-models.md) | Open-weight and free models, cheap-model economics, OpenRouter usage shares, Chinese versus US models, and policy on open models. |
+| [privacy-and-surveillance.md](privacy-and-surveillance.md) | Personal privacy, surveillance technology, data collection by companies and states, and the Fourth Amendment. |

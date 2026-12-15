@@ -1,0 +1,10 @@
+# Brain-computer interfaces and mind uploading
+
+Brain foundation models, neural decoding, brain-computer interfaces, and behavioral, functional or structural mind uploading.
+
+Running index, newest first. Each entry links to the episode outline (not a transcript) and the timestamped section. Times are caption start times.
+
+## Entries
+
+- **EP #321 · 2026-12-11 · 00:34:31**: Alexander lays out behavioral, functional and structural uploading; Dave says fast validation, not complexity, decides which fields AI cracks first. Peter cites 100+ BCI companies and resolution reaching single neurons; Alexander says we are "on the scaling ramp to human uploading" (00:38:30). [EP #321 00:34:31](../episodes/ep321-2026-12-11.md#003431-bcis-and-mind-uploading)
+- **EP #321 · 2026-12-11 · 00:30:35**: Peter describes Meta's open-source Universal Brain Model, trained on about 113,000 hours of brain recordings from 35,000+ people; it decoded 71% of typed characters but picked the right image only 16% of the time. Alexander calls it the easiest path to mind uploading. [EP #321 00:30:35](../episodes/ep321-2026-12-11.md#003035-metas-universal-brain-model)

@@ -1,0 +1,11 @@
+# AI identity and personhood
+
+AI personhood, consciousness and moral status, humans merging with AI, and the human–AI relationship. Relevant to the SIDLF framework.
+
+Running index, newest first. Each entry links to the episode outline (not a transcript) and the timestamped section. Times are caption start times.
+
+## Entries
+
+- **EP #321 · 2026-12-11 · 00:34:31**: Alexander's three kinds of mind uploading (behavioral, functional, structural) bear on what would count as a continuing identity. [EP #321 00:34:31](../episodes/ep321-2026-12-11.md#003431-bcis-and-mind-uploading)
+- **EP #321 · 2026-12-11 · 00:23:00**: Peter asks whether humanity is just a "bootloader" for AI; Alexander says no, humans will merge with AI optionally, and opting out costs some economic agency. [EP #321 00:23:00](../episodes/ep321-2026-12-11.md#002300-debate-is-suleyman-talking-his-own-book)
+- **EP #321 · 2026-12-11 · 00:02:17**: Peter notes Dario's pro-AI-personhood and consciousness views and says they will return to them, though the topic is not picked up later in this episode. [EP #321 00:02:17](../episodes/ep321-2026-12-11.md#000217-anthropic-ai-safety-and-open-weight-models)
