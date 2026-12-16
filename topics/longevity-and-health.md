@@ -6,6 +6,7 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #322 · 2026-12-15 · 01:44:40**: **Sponsored (Fountain Life):** 50% of heart-attack deaths come without warning; AI-analyzed CT angiography finds detectable coronary disease in 88% of people and soft plaque in 23% [per Fountain Life, sponsor data]. [EP #322 01:44:40](../episodes/ep322-2026-12-15.md#014211-nfts-crypto-and-the-next-store-of-wealth)
 - **EP #317 · 2026-11-28 · 01:56:25**: Sinclair says AI-driven cures of 5,000 diseases are possible but slowed by FDA trials; he rates a universal drug "better than 50% next year, 99% in five years" [Sinclair's estimate; Hassabis and Dario cited as saying disease could be cured within a decade]. [EP #317 01:56:25](../episodes/ep317-2026-11-28.md#015625-curing-disease-and-the-future-of-universal-drugs)
 - **EP #317 · 2026-11-28 · 00:59:54**: Longevity escape velocity discussed; Alexander says LEV may already exist in "spiky" subpopulations such as GLP-1 users [no source given]. [EP #317 00:59:54](../episodes/ep317-2026-11-28.md#005954-updated-longevity-escape-velocity-timelines)
 - **EP #317 · 2026-11-28 · 00:33:57**: Sinclair's SL-100 pill extends mouse lifespan ~35% or more, with AI screening 60 billion virtual molecules [Sinclair's lab data, no publication cited]. [EP #317 00:33:57](../episodes/ep317-2026-11-28.md#003357-sl-100-developing-an-age-reversal-pill)

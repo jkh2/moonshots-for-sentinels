@@ -4,6 +4,7 @@ Running indexes by topic, newest entries first. See the [repo README](../README.
 
 | Topic file | Covers |
 |---|---|
+| [ai-agents-and-computer-use.md](ai-agents-and-computer-use.md) | Autonomous and persistent agents, multi-agent orchestration, agent memory and context management, and computer-use assistants that operate software for people. |
 | [ai-and-national-security.md](ai-and-national-security.md) | AI as an instrument of state power, intelligence agencies and AI labs, US–China AI competition, espionage, and cyber incidents. |
 | [ai-energy-and-environment.md](ai-energy-and-environment.md) | Energy and water use of AI, data-center footprint, efficiency gains, and comparisons with other uses. |
 | [ai-for-science.md](ai-for-science.md) | AI making or accelerating scientific discoveries, autonomous research agents, robotic and wet labs, and mining historical or untapped data. Sponsored segments go here only if they carry substantive claims, marked as sponsored. |
