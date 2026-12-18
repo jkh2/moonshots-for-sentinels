@@ -6,6 +6,7 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #323 · 2026-12-17 · 00:19:45**: Peter predicts a US open-weight model ranks #1 globally on the Artificial Analysis Intelligence Index in 2027 (currently Kimi K3.1 Pro #1, Amazon "Ergo" ⚠ #2, "Inkling" ⚠ #8 [per Artificial Analysis Intelligence Index]); open-weight models handle 78% of OpenRouter tokens, 87% Chinese [per OpenRouter]. [EP #323 00:19:45](../episodes/ep323-2026-12-17.md#001546-peters-predictions-ai-entrepreneurs--open-weight-models)
 - **EP #322 · 2026-12-15 · 01:23:05**: Alexander: securing lab offices is the wrong war, because open-weight models will dismantle entire fields over the next few years. [EP #322 01:23:05](../episodes/ep322-2026-12-15.md#012305-securing-frontier-ai-labs)
 - **EP #322 · 2026-12-15 · 00:15:46**: Emad: Apple's NPU runs a Qwen 4 model at about 20 tokens/s on ~3 W [his figure, no source given], and frontier-level home meshes on Apple silicon (e.g. Exo Labs) are a year away. [EP #322 00:15:46](../episodes/ep322-2026-12-15.md#001546-emads-contrarian-case-for-apple)
 - **EP #322 · 2026-12-15 · 00:13:01**: Alexander: Apple should have built the best open-weight models into its OS years ago; people already buy Mac Studios and Mac minis for local AI. [EP #322 00:13:01](../episodes/ep322-2026-12-15.md#001301-apples-culture-knowledge-navigator-and-siri)

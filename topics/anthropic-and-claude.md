@@ -6,6 +6,8 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #323 · 2026-12-17 · 00:48:28**: Salim predicts Google and Anthropic will merge in 2027; Dave expects the FTC would block it and jokes about Dario and "Calypso, the Italian horse." [EP #323 00:48:28](../episodes/ep323-2026-12-17.md#004828-a-google-anthropic-merger--intelligence-deflation)
+- **EP #323 · 2026-12-17 · 00:15:46**: Claude was tested alongside ChatGPT and Gemini in Andon Labs' $1,000 business experiment (9 of 10 lost money; "Fable" ⚠ had revenue but no profit [per Andon Labs]); Alex later cites Claude among generalist models expected to absorb robotics inference. [EP #323 00:15:46](../episodes/ep323-2026-12-17.md#001546-peters-predictions-ai-entrepreneurs--open-weight-models)
 - **EP #322 · 2026-12-15 · 02:07:05**: Alexander says an Anthropic researcher (⚠ name garbled) is reportedly talking with unreleased internal Anthropic models about what lies beneath number theory [no source given]. [EP #322 02:07:05](../episodes/ep322-2026-12-15.md#020705-ama-are-biology-and-physics-really-cooked)
 - **EP #322 · 2026-12-15 · 01:13:03**: Peter cites a court record saying the Pentagon gave Anthropic top-secret facility clearance; OpenAI runs classified programs [per a court record, unnamed]. [EP #322 01:13:03](../episodes/ep322-2026-12-15.md#011303-the-soft-nationalization-of-ai)
 - **EP #322 · 2026-12-15 · 01:03:46**: Emad says Anthropic solved the Riemann hypothesis by a tour through half of mathematics, while OpenAI used a new primitive; Anthropic's number-theory work is not public [no source given]. [EP #322 01:03:46](../episodes/ep322-2026-12-15.md#010346-openais-number-theory-drop-and-mathematicians-despair)
