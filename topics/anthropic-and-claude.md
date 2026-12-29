@@ -6,6 +6,8 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #324 · 2026-12-28 · 00:51:11**: Emad says Anthropic likely has no better algorithm for running Claude than others; its edge is data, ingredients and RL work [Emad's assessment]. [EP #324 00:51:11](../episodes/ep324-2026-12-28.md#005111-can-open-source-keep-up-with-rsi-labs)
+- **EP #324 · 2026-12-28 · 00:03:22**: Alex cites "insinuations out of Anthropic" of a single beautiful definition underlying major open number-theory problems [no source given]. [EP #324 00:03:22](../episodes/ep324-2026-12-28.md#000322-daves-question-what-breaks-physics-first)
 - **EP #323 · 2026-12-17 · 00:48:28**: Salim predicts Google and Anthropic will merge in 2027; Dave expects the FTC would block it and jokes about Dario and "Calypso, the Italian horse." [EP #323 00:48:28](../episodes/ep323-2026-12-17.md#004828-a-google-anthropic-merger--intelligence-deflation)
 - **EP #323 · 2026-12-17 · 00:15:46**: Claude was tested alongside ChatGPT and Gemini in Andon Labs' $1,000 business experiment (9 of 10 lost money; "Fable" ⚠ had revenue but no profit [per Andon Labs]); Alex later cites Claude among generalist models expected to absorb robotics inference. [EP #323 00:15:46](../episodes/ep323-2026-12-17.md#001546-peters-predictions-ai-entrepreneurs--open-weight-models)
 - **EP #322 · 2026-12-15 · 02:07:05**: Alexander says an Anthropic researcher (⚠ name garbled) is reportedly talking with unreleased internal Anthropic models about what lies beneath number theory [no source given]. [EP #322 02:07:05](../episodes/ep322-2026-12-15.md#020705-ama-are-biology-and-physics-really-cooked)

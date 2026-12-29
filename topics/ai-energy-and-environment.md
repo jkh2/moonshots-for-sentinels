@@ -6,6 +6,7 @@ Running index, newest first. Each entry links to the episode outline (not a tran
 
 ## Entries
 
+- **EP #324 · 2026-12-28 · 00:46:58**: Emad: UK energy is about four times more expensive [per an earlier pod]; without cheap energy the UK can't keep up in robotics or AI. [EP #324 00:46:58](../episodes/ep324-2026-12-28.md#004658-sovereign-ai-and-the-future-of-open-source)
 - **EP #321 · 2026-12-11 · 00:39:35**: Citing an OpenAI technical report, Peter says an average ChatGPT/Codex query used about 0.33 Wh and 0.002 mL of on-site water as of July 2026. Salim says electricity-generation water should also count and that golf courses use about 50x the water of data centers; Dave says photonic chips could cut energy use 100x or more. [EP #321 00:39:35](../episodes/ep321-2026-12-11.md#003935-ais-water-footprint-30-million-queries-per-shower)
 - **EP #320 · 2026-12-09 · 01:06:32**: A new US energy law speeds permits and transmission; renewables plus batteries added 62.3 GW against 3 GW of fossil and nuclear [per Energy Information Administration; NRDC criticism]. [EP #320 01:06:32](../episodes/ep320-2026-12-09.md#010632-americas-new-energy-law-and-the-ai-power-race)
 - **EP #319 · 2026-12-05 · 02:04:20**: Floating data centers on barges (100 MW total) beside Houston gas plants; hosts sketch rising water-based and space-based compute [no source given]. [EP #319 02:04:20](../episodes/ep319-2026-12-05.md#020420-floating-data-centers-and-the-future-of-compute)

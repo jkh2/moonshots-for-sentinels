@@ -28,6 +28,7 @@ analysis/
 
 | Episode | Published | Outline | Video |
 |---|---|---|---|
+| EP #324: Moonshots Hot Seat: Our Hardest Questions on P(Doom), Aliens, Cryo & the Meaning of Life | 2026-12-28 | [episodes/ep324-2026-12-28.md](episodes/ep324-2026-12-28.md) | [YouTube](https://www.youtube.com/watch?v=WInK7sMtwck) |
 | EP #323: 2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | 2026-12-17 | [episodes/ep323-2026-12-17.md](episodes/ep323-2026-12-17.md) | [YouTube](https://www.youtube.com/watch?v=xm8Z-S9QX1c) |
 | EP #322: OpenAI Strikes Back With GPT-6.3 Astra, AI's Soft Nationalization, and Vance Rejects UBI | 2026-12-15 | [episodes/ep322-2026-12-15.md](episodes/ep322-2026-12-15.md) | [YouTube](https://www.youtube.com/watch?v=zPQ_tOXu-bw) |
 | EP #321: Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | 2026-12-11 | [episodes/ep321-2026-12-11.md](episodes/ep321-2026-12-11.md) | [YouTube](https://www.youtube.com/watch?v=uOB3NkwkiCE) |
@@ -56,6 +57,7 @@ analysis/
 | Open and free models | [topics/open-and-free-models.md](topics/open-and-free-models.md) |
 | Privacy and surveillance | [topics/privacy-and-surveillance.md](topics/privacy-and-surveillance.md) |
 | Space and orbital infrastructure | [topics/space-and-orbital-infrastructure.md](topics/space-and-orbital-infrastructure.md) |
+| UAPs and non-human intelligence | [topics/uaps-and-non-human-intelligence.md](topics/uaps-and-non-human-intelligence.md) |
 
 ## Analysis
 
